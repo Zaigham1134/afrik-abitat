@@ -1,0 +1,340 @@
+{
+  "cards": [
+    {
+      "name": "Teyliom Properties",
+      "desc": "One of West Africa's most established developers. Large-scale residential, commercial, and mixed-use projects with...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }, { "label": "Diamniadio / Thies", "color": "bg-[#E0F2FE] text-[#0369A1]" }],
+      "link": "www.teyliomproperties.com"
+    },
+    {
+      "name": "Sablux Group",
+      "desc": "Redefining urban living through sustainable, design-led projects. Integrated model for eco-conscious communities in both city a...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }, { "label": "Petite Côte", "color": "bg-[#FEF3C7] text-[#92400E]" }],
+      "link": "www.sabluxgroup.com"
+    },
+    {
+      "name": "SPDI",
+      "desc": "High-quality residential developments tailored to local and international buyers. Emphasizes transparency, reliability, and...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }],
+      "link": "www.spdi.sn"
+    },
+    {
+      "name": "SENEGINDIA",
+      "desc": "Develops residential communities, serviced plots, and mixed-use projects aligned with Senegal's urban expansion. Positions dias...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }, { "label": "Diamniadio / Thies", "color": "bg-[#E0F2FE] text-[#0369A1]" }],
+      "link": "www.senegindia.com"
+    },
+    {
+      "name": "SERTEM Group",
+      "desc": "Decades of construction and infrastructure expertise in premium real estate. Focuses on high-end residential and commercial a...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }],
+      "link": "www.sertemgroupe.com"
+    },
+    {
+      "name": "SENEBATI",
+      "desc": "Practical, well-constructed residential projects for accessibility and long-term value. Grounded approach appeals to dias...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }],
+      "link": "www.senebatimo.com"
+    },
+    {
+      "name": "Réalités Senegal",
+      "desc": "Combines development, brokerage, and advisory services for a full-spectrum real estate experience. Client-first approach a...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }],
+      "link": "www.realites-senegal.sn"
+    },
+    {
+      "name": "Focus Immobilier",
+      "desc": "Boutique firm specializing in curated property solutions and personalized diaspora support. Deep local knowledge c...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }],
+      "link": "www.focusmanagement.sn"
+    },
+    {
+      "name": "SIPRES",
+      "desc": "Cornerstone of Senegal's real estate sector. Large-scale residential communities across Dakar suburbs (Liberté, Sacré-Coeur...",
+      "tags": [{ "label": "Dakar", "color": "bg-[#166534] text-white" }, { "label": "Petite Côte", "color": "bg-[#FEF3C7] text-[#92400E]" }],
+      "link": "www.sipres.sn"
+    }
+  ],
+  "developers": {
+    "1": [
+      {
+        "name": "Teyliom Properties",
+        "link": "www.teyliomproperties.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "One of West Africa's most established developers. Large-scale residential, commercial, and mixed-use projects with fully integrated development-to-management solutions. Strong choice for diaspora investors seeking landmark urban developments."
+      },
+      {
+        "name": "Sablux Group",
+        "link": "www.sabluxgroup.com",
+        "coverage": ["Dakar (core)", "Petite Côte"],
+        "about": "Redefining urban living through sustainable, design-led projects. Integrated model for eco-conscious communities in both city and coastal environments. Appeals to lifestyle-driven diaspora investors."
+      },
+      {
+        "name": "SPDI",
+        "link": "www.spdi.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "High-quality residential developments tailored to local and international buyers. Emphasizes transparency, reliability, and personalized diaspora support throughout the acquisition process."
+      },
+      {
+        "name": "SENEGINDIA",
+        "link": "www.senegindia.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Develops residential communities, serviced plots, and mixed-use projects aligned with Senegal's urban expansion. Positions diaspora investors to benefit from early-stage opportunities in rapidly developing corridors."
+      },
+      {
+        "name": "SERTEM Group",
+        "link": "www.sertemgroupe.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Decades of construction and infrastructure expertise in premium real estate. Focuses on high-end residential and commercial assets offering durable, quality-driven investments."
+      },
+      {
+        "name": "SENEBATI",
+        "link": "www.senebatimo.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Practical, well-constructed residential projects for accessibility and long-term value. Grounded approach appeals to diaspora buyers seeking reliable investments in Dakar's core urban market."
+      },
+      {
+        "name": "Réalités Senegal",
+        "link": "www.realites-senegal.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "Combines development, brokerage, and advisory services for a full-spectrum real estate experience. Client-first approach and deep market insight across the capital region."
+      },
+      {
+        "name": "Focus Immobilier",
+        "link": "www.focusmanagement.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "Boutique firm specializing in curated property solutions and personalized diaspora support. Deep local knowledge connecting buyers to carefully selected opportunities in Dakar's most desirable neighborhoods."
+      },
+      {
+        "name": "SIPRES",
+        "link": "www.sipres.sn",
+        "coverage": ["Dakar (core)", "Petite Côte"],
+        "about": "Cornerstone of Senegal's real estate sector. Large-scale residential communities across Dakar suburbs (Liberté, Sacré-Coeur) and parts of the Petite Côte. Long-standing credibility and structured urban planning."
+      },
+      {
+        "name": "SICAP",
+        "link": "www.sicap.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "Historic legacy institution that shaped many of Dakar's iconic neighborhoods. Provides diaspora buyers access to well-established communities backed by strong institutional credibility."
+      }
+    ],
+    "2": [
+      {
+        "name": "SAGE Immobilier",
+        "link": "www.sage-immo.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Contemporary residential and commercial projects in Dakar and high-growth zones. Focuses on modern design and strategic locations offering diaspora investors a balance of lifestyle appeal and growth potential."
+      },
+      {
+        "name": "Addoha Groupe Senegal",
+        "link": "www.addohaafrique.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Part of the renowned Groupe Addoha. Large-scale residential communities and affordable housing with international expertise and structured development models. Strong institutional backing."
+      },
+      {
+        "name": "Artémis Promotion Immobilière",
+        "link": "www.artemis-immo.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Mid- to high-end residential developments with modern architecture and functional design. Projects cater to buyers prioritizing contemporary living spaces in well-located urban neighborhoods."
+      },
+      {
+        "name": "AUBI SA Senegal",
+        "link": "www.aubi-sa.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "Active in both construction and real estate development, delivering residential and mixed-use projects grounded in solid engineering practices. Dual expertise provides confidence in execution quality."
+      },
+      {
+        "name": "Belel Immo",
+        "link": "www.belelimmo.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Accessible residential developments tailored to local demand. Emphasizes affordability and efficient project delivery, offering diaspora buyers entry-level investment opportunities in Dakar."
+      },
+      {
+        "name": "Bel Horizon Immo SARL",
+        "link": "www.bhi-sarl.com",
+        "coverage": ["Dakar (core)", "Petite Côte"],
+        "about": "Residential properties combining practical layouts with attractive locations in Dakar and the Petite Côte. Positions investors to benefit from lifestyle-driven growth in coastal and suburban zones."
+      },
+      {
+        "name": "Blue City Key",
+        "link": "www.bluecitykey.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Contemporary residential with a focus on urban convenience and modern finishes. Targets buyers seeking ready-to-move-in properties in well-connected Dakar neighborhoods."
+      },
+      {
+        "name": "Lotus Immobilier",
+        "link": "www.lotus-immobilier.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Develops residential properties with emphasis on comfort, aesthetics, and livability. Projects designed for both local and international buyers seeking quality homes in established urban settings."
+      },
+      {
+        "name": "IKON Development",
+        "link": "www.ikon-development.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Forward-looking developer focused on modern, design-driven residential and mixed-use projects. Emphasis on innovation and urban lifestyle. Appeals to diaspora investors seeking assets aligned with global standards."
+      },
+      {
+        "name": "FIMOLUX Keur Invest",
+        "link": "www.fimolux.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Residential developments and property investment solutions tailored to individuals and diaspora clients. Blends development with investment facilitation for accessible pathways to property ownership."
+      },
+      {
+        "name": "Keur Invest Senegal",
+        "link": "www.keurinvest.sn",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Real estate and investment facilitation focused on diaspora investors. Supports buyers through sourcing, structuring, and project coordination. Practical, client-oriented approach to simplifying property ownership in Senegal."
+      },
+      {
+        "name": "Kalia Senegal",
+        "link": "www.residenceskalia.com",
+        "coverage": ["Dakar (core)", "Petite Côte"],
+        "about": "Residential and mixed-use projects focused on lifestyle and community living. Presence in growth corridors and coastal regions offering high value and quality of life."
+      }
+    ],
+    "3": [
+      {
+        "name": "Casaorascom",
+        "link": "www.casaorascom.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Real estate development active in Senegal's growing residential market."
+      },
+      {
+        "name": "Proxim Ville Senegal",
+        "link": "www.proximville.com",
+        "coverage": ["Diamniadio / Thies"],
+        "about": "Specializes in serviced land, housing developments, and urban expansion projects in peri-urban Dakar and expansion zones. Relevant for diaspora buyers looking to invest early in developing neighborhoods."
+      },
+      {
+        "name": "DIMA Groupe",
+        "link": "www.dimagroupe.com",
+        "coverage": ["Dakar (core)"],
+        "about": "Residential and commercial projects supported by solid construction expertise across Dakar and surrounding regions. Diversified approach provides a mix of housing and investment-oriented opportunities."
+      },
+      {
+        "name": "PRIAMS Senegal",
+        "link": "www.priams.sn",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Extension of Groupe PRIAMS. Structured residential in Dakar and Diamniadio leveraging European development standards. High-quality projects with strong planning and execution frameworks."
+      },
+      {
+        "name": "Africa Real Estate SA",
+        "link": "www.are-fifa.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Residential and mixed-use projects designed to meet rising urban demand. Regional outlook and flexible project scope make it a relevant partner for diaspora investors exploring diverse opportunities."
+      },
+      {
+        "name": "AH Africa",
+        "link": "www.ah-africa.com",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Active in Dakar and expanding urban areas, focusing on real estate development and investment facilitation. Positions itself as a bridge between local opportunities and international investors."
+      },
+      {
+        "name": "CDC-Habitat Senegal",
+        "link": "www.cdc-habitat.sn",
+        "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+        "about": "Backed by CDC Habitat. Structured residential projects with strong institutional framework in Dakar and Diamniadio. Focus on large-scale housing offering diaspora investors stability and long-term governance."
+      },
+      {
+        "name": "CSE Immobilier",
+        "link": "www.cseimmobilier.sn",
+        "coverage": ["Dakar (core)"],
+        "about": "Client-oriented residential development and property services. Practical approach delivering accessible housing solutions for local buyers and diaspora investors."
+      }
+    ]
+  },
+  "contractors": [
+    {
+      "name": "JIWALL",
+      "link": "www.jiwall.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "Proptech and construction coordination platform. Innovative 'crowdbuilding' model enables investors to co-develop projects while reducing acquisition costs and increasing transparency. Tech-enabled end-to-end building solution for diaspora clients."
+    },
+    {
+      "name": "Global Properties Senegal",
+      "link": "www.globalproperties.sn",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "Land development, residential projects, and advisory services. Full-service support from acquisition to construction. Practical, guided project execution for diaspora investors."
+    },
+    {
+      "name": "AFEX Group Senegal",
+      "link": "www.afexgroupsn.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "Integrated construction and real estate combining engineering, construction, and investment advisory. Turnkey solutions from design and build to property management with strong emphasis on quality control and transparency."
+    },
+    {
+      "name": "KATOS Consulting",
+      "link": "www.katosconsulting.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies", "Petite Côte"],
+      "about": "Multidisciplinary BTP firm offering land sourcing, legal verification, construction, and project management. Strong due diligence focus makes it particularly valuable for diaspora clients seeking secure, well-managed building projects."
+    },
+    {
+      "name": "Bati Renov",
+      "link": "www.bati-reno.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "General construction and renovation offering comprehensive building services nationwide. Specializes in residential construction, renovations, and infrastructure works with full project oversight from design to execution."
+    },
+    {
+      "name": "Prestige Construction Management",
+      "link": "www.senegalprestigeconstruction.com",
+      "coverage": ["Dakar (core)"],
+      "about": "High-quality residential construction, renovation, and engineering services including civil, electrical, and plumbing. Delivers tailored solutions with adherence to timelines, budgets, and professional standards."
+    },
+    {
+      "name": "GETRAN Immo Groupe",
+      "link": "www.groupegetran.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "Combines construction expertise with large-scale real estate development. Active in Dakar and Diamniadio delivering integrated urban projects including residential buildings, commercial spaces, and infrastructure. City-scale development capability."
+    }
+  ],
+  "propertyManagement": [
+    {
+      "name": "AFSI-IMMO",
+      "link": "www.afsi-immo.com",
+      "coverage": ["Dakar (core)"],
+      "about": "Rental management, leasing, and investment advisory in Plateau, Almadies, and Ngor. Structured asset oversight and client transparency. Well-suited for diaspora investors seeking hands-off, professionally managed assets."
+    },
+    {
+      "name": "B.S.K. IMMO",
+      "link": "www.bskimmo.com",
+      "coverage": ["Dakar (core)"],
+      "about": "Property management, rental services, and real estate brokerage. Focuses on tenant placement, rent collection, and property maintenance for steady rental performance across Dakar."
+    },
+    {
+      "name": "Horizon Properties",
+      "link": "www.horizonsn.com",
+      "coverage": ["Dakar (core)"],
+      "about": "Leasing, asset management, and advisory services. Client-focused and market-responsive, helping property owners optimize occupancy and maintain asset value."
+    },
+    {
+      "name": "Immo Sen",
+      "link": "www.immosen.sn",
+      "coverage": ["Dakar (core)"],
+      "about": "Established real estate operator providing property management alongside sales and rental brokerage. Supports landlords through tenant sourcing, lease management, and property oversight."
+    },
+    {
+      "name": "Le Figaro Propriétés Senegal",
+      "link": "www.properties.lefigaro.com",
+      "coverage": ["Dakar (core)"],
+      "about": "High-end property management for premium Dakar neighborhoods. Curated tenant placement, concierge-level service, and meticulous property care for luxury or high-value assets."
+    },
+    {
+      "name": "Saly Immo Senegal (DHS Immo)",
+      "link": "www.dhsimmo.com",
+      "coverage": ["Dakar (core)", "Petite Côte"],
+      "about": "Property management and rental services covering Dakar and coastal areas. Accessible and consistent service delivery for diaspora investors with residential holdings along the Petite Côte."
+    },
+    {
+      "name": "Dakar Habitat",
+      "link": "www.dakarhabitat.com",
+      "coverage": ["Dakar (core)"],
+      "about": "Local real estate and property management active across Dakar. Offers rental management, property supervision, and maintenance coordination with a focus on dependable day-to-day service."
+    },
+    {
+      "name": "Basturk Senegal (SenHub Immo)",
+      "link": "www.senhubimmo.com",
+      "coverage": ["Dakar (core)", "Diamniadio / Thies"],
+      "about": "Multidisciplinary property management, construction, and real estate services. Integrated model supporting both asset management and property improvements — valuable for diaspora clients seeking a single partner."
+    }
+  ]
+}

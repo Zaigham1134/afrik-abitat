@@ -1,0 +1,191 @@
+{
+  "developers": [
+    {
+      "id": 1,
+      "developer": "SENEBATI",
+      "featuredProject": "LUXURIA Cité SENEBATI – Diamniadio",
+      "website": "www.senebatimmo.com",
+      "concept": "Strategically located in the heart of the Diamniadio Urban Pole 4th Arrondissement, the Cité SENEBATI Diamniadio stands as a hallmark of architectural finesse and excellence. Situated just 30 km from Dakar, this project is designed as a sanctuary of modern, refined living. By blending comfort, well-being, and conviviality, the development offers a sophisticated lifestyle set within a serene, lush green environment. It serves as an ideal destination for those seeking high-standing residential properties within an internationally standardized, secure community.",
+      "highlights": [
+        "Strategic Location: Nestled in the dynamic 4th arrondissement of the Diamniadio Urban Pole, ensuring high accessibility and future growth potential.",
+        "International Standards: A fully secure, gated community master-planned to meet rigorous international urban planning criteria.",
+        "Unique Architectural Cachet: Residences defined by modern, refined aesthetic appeal.",
+        "Green Oasis: A tranquil living environment surrounded by greenery, providing a peaceful escape from the bustle of the city while remaining within reach of Dakar."
+      ],
+      "propertyTypes": [
+        {
+          "type": "Villas F6 (High Standing)",
+          "beds": 6,
+          "baths": 5,
+          "terraces": 2,
+          "size": "454 m²",
+          "price": "400 000 000 FCFA",
+          "description": "Expansive luxury homes offering 454 m² of built area, complete with a private swimming pool and three distinct gardens and a garage."
+        },
+        {
+          "type": "Villas F5 (Standing)",
+          "beds": 5,
+          "baths": 4,
+          "terraces": 2,
+          "size": "359 m²",
+          "price": "From 280 000 000 FCFA",
+          "description": "Premium residential villas with a built area of 359 m². Pool, Garden & Garage."
+        },
+        {
+          "type": "Apartments F4 (Modern)",
+          "beds": 3,
+          "baths": 2.5,
+          "terraces": 1,
+          "size": "220 m²",
+          "price": "From 150 000 000 FCFA",
+          "description": "Spacious 220 m² units featuring the added convenience of private underground parking."
+        },
+        {
+          "type": "Commercial & Office Spaces",
+          "size": "180 m² to 200 m²",
+          "price": "From 80 000 000 FCFA to 100 000 000 FCFA",
+          "description": "Versatile units ranging from 180 m² to 200 m²."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "developer": "BELEL IMMO",
+      "featuredProject": "Grand Bassam Residence, Le Virage, Dakar",
+      "website": "www.belelimmo.com",
+      "concept": "The Grand Bassam Residence is an ultra-premium residential masterpiece rising majestically across 11 stories in the heart of Dakar's highly coveted Le Virage district. Designed to offer an incomparable lifestyle right on the water's edge, the residence seamlessly marries architectural elegance, contemporary comfort, and sophisticated modern engineering. Conceived as an urban sanctuary for discerning modern families, the project invites residents to embrace an exceptional coastal way of living. Every day begins with the refreshing breeze of the Atlantic and unobstructed ocean panoramas, while its strategic location places residents minutes away from Dakar's premier conveniences, including Auchan, NSIA Bank, and the Exclusive Hypermarket.",
+      "propertyTypes": [
+        {
+          "type": "F2 Apt",
+          "beds": 1,
+          "baths": 2,
+          "variants": [
+            { "name": "Type Y", "size": "70 m²" },
+            { "name": "Type V", "size": "82 m²" },
+            { "name": "Type X", "size": "91 m²" }
+          ]
+        },
+        {
+          "type": "F3 Apt",
+          "beds": 2,
+          "baths": 2.5,
+          "variants": [
+            { "name": "Type U", "size": "123 m²" },
+            { "name": "Type Z", "size": "153 m²" }
+          ]
+        },
+        {
+          "type": "F4 Apt",
+          "beds": 3,
+          "baths": 3,
+          "variants": [
+            { "name": "Type W", "size": "197 m²" },
+            { "name": "Type U", "size": "201 m²" },
+            { "name": "Type Y", "size": "208 m²" },
+            { "name": "Type V", "size": "222 m²" },
+            { "name": "Type W", "size": "233 m²" }
+          ]
+        },
+        {
+          "type": "F5 Apt / Penthouse",
+          "beds": 4,
+          "baths": 4,
+          "variants": [
+            { "name": "Type W", "size": "416 m²" },
+            { "name": "Type U", "size": "490 m²" }
+          ]
+        },
+        {
+          "type": "Commercial Spaces (Ground Floor / RDC)",
+          "variants": [
+            { "name": "Unit A", "size": "270 m²" },
+            { "name": "Unit B", "size": "182 m²" }
+          ],
+          "features": ["Showroom", "Storage Room", "Dedicated Bathrooms", "Courtyard"]
+        }
+      ],
+      "amenities": [
+        "Swimming Pool",
+        "Concierge Lobby",
+        "Private underground garage",
+        "24/7 Security System",
+        "Panoramic View of the City",
+        "Back up Power/Water Infrastructure"
+      ],
+      "financing": [
+        {
+          "option": "OPTION 1: VERA (Off-Plan / Construction-linked Payment Plan)",
+          "details": "With 20% initial deposit due at reservation."
+        },
+        {
+          "option": "OPTION 2: Bank Financing / Mortgage",
+          "details": "With 20% client down payment. 80% balance is covered via a pre-approved mortgage line through the developer's partner banks, benefiting from exclusive, preferred interest rates."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "developer": "TEYLIOM PROPERTIES",
+      "featuredProject": "DIVINITY Residence in Mamelles, Dakar",
+      "website": "www.teyliomproperties.com",
+      "overview": [
+        "An Iconic, One-of-a-Kind Address: A location of absolute rarity in Dakar, facing the open sea and historically symbolic landmarks.",
+        "Intelligent Living Ecosystem: The perfect marriage of grand architectural volumes, soberly elegant finishes, and the everyday comfort of home automation.",
+        "A Secure High-Value Asset: Situated in a highly sought-after coastal strip where land supply is strictly finite, ensuring elite capital appreciation and premium rental yields."
+      ],
+      "concept": "DIVINITY is far more than a standard residential development; it is a prestigious address nestled in the iconic Mamelles neighborhood of Ouakam, Dakar. The project was born from a clear vision: to create a subtle and harmonious dialogue between contemporary architecture and a unique natural landscape. Standing directly opposite the dominant cliffs of the Cap-Vert peninsula and the majestic Mosque of the Divinity, the residence offers its occupants a living environment where serenity, urban modernity, and a permanent reconnection with the horizon seamlessly blend. The architecture prioritizes balanced volumes, generous living spaces, and a fluid indoor-outdoor connection, maximizing natural light exposure and offering a continuous sense of escape toward the Atlantic Ocean.",
+      "buildingConfig": "Basement levels + Ground Floor + Mezzanine + 10 Floors",
+      "typologies": "Premium, connected smart apartments (1, 2, and 3-bedroom units) and luxury Duplexes.",
+      "propertyTypes": [
+        {
+          "type": "Apartment - F2",
+          "beds": 1,
+          "baths": 2,
+          "features": "Private Terrace",
+          "size": "77.41 m²",
+          "description": "An optimized space, ideal for young professionals or premium buy-to-let investments: Living Area: Light-filled living room (24.56 m²) opening onto a private terrace (5.04 m²), a modern kitchenette (7.13 m²), a hallway (2.10 m²), and a powder room/guest toilet (2.15 m²)."
+        },
+        {
+          "type": "Apartment - F3",
+          "beds": 2,
+          "baths": 3,
+          "features": "Private Terrace",
+          "size": "143.43 m²"
+        },
+        {
+          "type": "Apartment - F4",
+          "beds": 3,
+          "baths": 3,
+          "features": "Large Terrace",
+          "size": "193.14 m²"
+        },
+        {
+          "type": "Duplex – Type 02 Prestige",
+          "beds": 5,
+          "baths": 5,
+          "size": "~524 m²",
+          "description": "The ultimate expression of vertical luxury, meticulously laid out across two expansive floors."
+        }
+      ],
+      "amenities": [
+        "Swimming Pool",
+        "Fitness Club",
+        "Multipurpose Room",
+        "Event Space",
+        "Security System",
+        "Elevator",
+        "Concierge Services",
+        "Private Parking"
+      ],
+      "surroundings": [
+        "Major Transit Routes",
+        "Shopping Mall",
+        "Restaurants & Bars",
+        "Clinics & Banks",
+        "World-Famous Mosque of the Divinity",
+        "Mamelles Lighthouse and Beaches"
+      ],
+      "officeAddress": "Trilenium Building, 6 Avenue Franklin Roosevelt x Kleber, Dakar"
+    }
+  ]
+}
